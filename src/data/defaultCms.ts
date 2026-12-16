@@ -53,7 +53,7 @@ export const defaultSiteCms: SiteCmsData = {
       es: '5.0 ★ (63 Reseñas)',
     },
     logoUrl: '/assets/aistudio/MILMUR_Land_Management_Logo_5fcfcec4.jpg',
-    heroImageUrl: '/assets/milmur/hero-mulcher.jpg',
+    heroImageUrl: '/assets/milmur/photo-2.jpg',
     assistantAvatarUrl: '/assets/aistudio/Sarah_ad20b330.jpg',
     contractorToolPin: '1234',
     websiteUrl: 'https://milmur.com',
@@ -503,112 +503,112 @@ export const defaultSiteCms: SiteCmsData = {
   ],
   workPhotos: [
     {
-      id: 'milmur-cat-fleet',
-      url: '/assets/lowe/project-1.webp',
-      titleEn: 'Caterpillar Forestry Mulcher Deployment',
-      titleEs: 'Despliegue de Trituradora Caterpillar',
+      id: 'milmur-storm-mulcher-action',
+      url: '/assets/milmur/photo-2.jpg',
+      titleEn: 'ASV RT-135 & M450s Drum Mulcher in Action',
+      titleEs: 'Trituradora ASV RT-135 con Cabezal M450s en Acción',
       locationEn: 'Homosassa, FL',
       locationEs: 'Homosassa, FL',
       captionEn:
-        'Heavy-duty CAT tracked loader mobilized for rapid Central Florida vegetation management.',
+        'High-flow tracked forestry mulcher grinding fallen storm timber and heavy limbs cleanly on-site.',
       captionEs:
-        'Cargador sobre orugas Caterpillar movilizado para manejo de vegetación en Florida Central.',
+        'Trituradora forestal de alto flujo pulverizando árboles caídos por tormenta y ramas pesadas en el sitio.',
     },
     {
-      id: 'milmur-trail-corridor',
-      url: '/assets/lowe/project-2.webp',
-      titleEn: 'Woodland Access & Trail Cut-In',
-      titleEs: 'Apertura de Camino y Sendero Forestal',
-      locationEn: 'Crystal River, FL',
-      locationEs: 'Crystal River, FL',
-      captionEn:
-        'Clean corridor cut through dense pines and understory while leaving a protective mulch bed.',
-      captionEs:
-        'Acceso limpio abierto entre pinos y maleza dejando una cama protectora de viruta natural.',
-    },
-    {
-      id: 'milmur-cat-rig',
-      url: '/assets/lowe/project-3.webp',
-      titleEn: 'Commercial Mulching Unit Ready for Dispatch',
-      titleEs: 'Unidad Comercial Lista para Despacho',
-      locationEn: 'Inverness / Citrus County, FL',
-      locationEs: 'Inverness / Condado de Citrus, FL',
-      captionEn:
-        'Purpose-built tracked forestry mulcher tackling invasive scrub, palmetto, and timber.',
-      captionEs:
-        'Trituradora forestal sobre orugas lista para erradicar matorral invasor y palmetto.',
-    },
-    {
-      id: 'milmur-cab-action',
-      url: '/assets/lowe/project-4.webp',
-      titleEn: 'In-Cab Precision Brush Control',
-      titleEs: 'Control Preciso de Maleza en Cabina',
-      locationEn: 'Brooksville, FL',
-      locationEs: 'Brooksville, FL',
-      captionEn:
-        'Precision clearing of thick overgrowth while protecting mature Florida oaks and root zones.',
-      captionEs:
-        'Limpieza precisa de maleza espesa protegiendo robles maduros y su sistema radicular.',
-    },
-    {
-      id: 'milmur-selective-canopy',
-      url: '/assets/lowe/project-5.webp',
-      titleEn: 'Selective Acreage & Canopy Preservation',
-      titleEs: 'Limpieza Selectiva y Preservación',
-      locationEn: 'Ocala / Marion County, FL',
-      locationEs: 'Ocala / Condado de Marion, FL',
-      captionEn:
-        'Opening unusable acreage into park-like pasture while preserving healthy native canopy.',
-      captionEs:
-        'Transformación de acres cerrados en áreas limpias conservando el dosel arbóreo nativo.',
-    },
-    {
-      id: 'milmur-dense-understory',
-      url: '/assets/madison/fb-3.jpg',
-      titleEn: 'Saw Palmetto & Invasive Understory',
-      titleEs: 'Palmetto y Sotobosque Invasor',
-      locationEn: 'Spring Hill, FL',
-      locationEs: 'Spring Hill, FL',
-      captionEn:
-        'Dense Florida palmetto and invasive scrub mulched cleanly to grade without disturbing topsoil.',
-      captionEs:
-        'Palmetto denso y maleza invasora triturados al ras sin dañar la capa superficial del suelo.',
-    },
-    {
-      id: 'milmur-driveway-opening',
-      url: '/assets/madison/fb-2.jpg',
-      titleEn: 'Homesite Driveway & Sightline Clearing',
-      titleEs: 'Apertura de Entrada y Visibilidad',
-      locationEn: 'Hudson, FL',
-      locationEs: 'Hudson, FL',
-      captionEn:
-        'Reclaimed overgrown property entrance creating immediate access for builders and owners.',
-      captionEs:
-        'Entrada de propiedad despejada para acceso inmediato de propietarios y contratistas.',
-    },
-    {
-      id: 'milmur-before-after',
-      url: '/assets/madison/maps-1.jpg',
-      titleEn: 'Lot Transformation & Wildfire Fuel Reduction',
-      titleEs: 'Transformación de Lote y Prevención',
+      id: 'milmur-dual-fleet',
+      url: '/assets/milmur/photo-3.jpg',
+      titleEn: 'Caterpillar & ASV Dual Mulching Fleet',
+      titleEs: 'Flota Doble Caterpillar y ASV Lista para Operar',
       locationEn: 'Citrus County, FL',
       locationEs: 'Condado de Citrus, FL',
       captionEn:
-        'Eliminated heavy ladder fuels and invasive brush around residential perimeter structures.',
+        'Commercial CAT and ASV RT-135 Posi-Track forestry mulchers working side-by-side beneath mature live oaks.',
       captionEs:
-        'Eliminación de combustible vegetal denso y maleza invasora en perímetro residencial.',
+        'Equipos comerciales CAT y ASV RT-135 Posi-Track trabajando juntos bajo robles maduros preservados.',
     },
     {
-      id: 'milmur-overgrowth-prep',
-      url: '/assets/lowe/project-6.webp',
-      titleEn: 'Pre-Clearing Overgrown Acreage',
-      titleEs: 'Evaluación Previa en Terreno Cerrado',
+      id: 'milmur-understory-park',
+      url: '/assets/milmur/photo-1.jpg',
+      titleEn: 'Woodland Understory & Canopy Preservation',
+      titleEs: 'Limpieza de Sotobosque y Preservación Arbórea',
+      locationEn: 'Crystal River, FL',
+      locationEs: 'Crystal River, FL',
+      captionEn:
+        'Dense invasive undergrowth cleared cleanly into walkable mulch while protecting mature native hardwoods.',
+      captionEs:
+        'Sotobosque invasor despejado con cama de viruta natural protegiendo los árboles nativos maduros.',
+    },
+    {
+      id: 'milmur-pond-bank',
+      url: '/assets/milmur/photo-4.jpg',
+      titleEn: 'Waterfront & Pond Bank Clearing',
+      titleEs: 'Limpieza de Orillas y Estanques',
+      locationEn: 'Inverness, FL',
+      locationEs: 'Inverness, FL',
+      captionEn:
+        'Reclaimed overgrown residential pond slope down to the cypress shoreline for clear water views and access.',
+      captionEs:
+        'Recuperación de talud hasta la orilla de cipreses para devolver visibilidad y acceso limpio al agua.',
+    },
+    {
+      id: 'milmur-trail-corridor',
+      url: '/assets/milmur/photo-5.jpg',
+      titleEn: 'Pine & Oak Trail Corridor Cut-In',
+      titleEs: 'Apertura de Sendero Entre Pinos y Robles',
+      locationEn: 'Brooksville, FL',
+      locationEs: 'Brooksville, FL',
+      captionEn:
+        'Smooth, navigable woodland corridor mulched between towering Florida pines with zero soil disturbance.',
+      captionEs:
+        'Corredor forestal transitable entre pinos de Florida con cama uniforme de viruta sin dañar el suelo.',
+    },
+    {
+      id: 'milmur-cat-pine-tract',
+      url: '/assets/milmur/photo-6.jpg',
+      titleEn: 'CAT Forestry Mulcher on Pine Acreage',
+      titleEs: 'Trituradora CAT en Terreno de Pinos',
+      locationEn: 'Ocala / Marion County, FL',
+      locationEs: 'Ocala / Condado de Marion, FL',
+      captionEn:
+        'Selective palmetto and ladder-fuel removal across longleaf pine acreage to reduce wildfire risk.',
+      captionEs:
+        'Eliminación selectiva de palmetto y combustible vegetal en hectáreas de pino para prevenir incendios.',
+    },
+    {
+      id: 'milmur-grapple-excavator',
+      url: '/assets/milmur/photo-7.jpg',
+      titleEn: 'Takeuchi Grapple Excavator & Site Prep',
+      titleEs: 'Excavadora con Pinza y Preparación de Obra',
+      locationEn: 'Spring Hill, FL',
+      locationEs: 'Spring Hill, FL',
+      captionEn:
+        'Hydraulic grapple excavator stacking cut pine logs cleanly beside a newly poured residential foundation pad.',
+      captionEs:
+        'Excavadora hidráulica con pinza apilando troncos de pino junto a una losa residencial recién colada.',
+    },
+    {
+      id: 'milmur-aerial-acreage',
+      url: '/assets/milmur/photo-8.jpg',
+      titleEn: 'Aerial Multi-Acre Selective Clearing',
+      titleEs: 'Vista Aérea de Limpieza Selectiva por Acres',
+      locationEn: 'Citrus County, FL',
+      locationEs: 'Condado de Citrus, FL',
+      captionEn:
+        'Drone view of an open multi-acre tract selectively cleared right to the road while keeping prime shade trees.',
+      captionEs:
+        'Vista aérea de una propiedad de varios acres despejada hasta el camino conservando los mejores árboles de sombra.',
+    },
+    {
+      id: 'milmur-stump-extraction',
+      url: '/assets/milmur/photo-9.jpg',
+      titleEn: 'Heavy Root Ball & Stump Extraction',
+      titleEs: 'Extracción Pesada de Tocones y Raíces',
       locationEn: 'Central Florida',
       locationEs: 'Florida Central',
       captionEn:
-        'Thick coastal brush and tangled vines assessed prior to deploying our mulching fleet.',
+        'Precision excavator extraction of a massive uprooted tree stump and root mass safely adjacent to a home.',
       captionEs:
-        'Vegetación cerrada y enredaderas evaluadas antes de desplegar nuestra maquinaria.',
+        'Extracción precisa con excavadora de un tocón masivo y raíz junto a una vivienda sin daños.',
     },
   ],
   reviews: [
