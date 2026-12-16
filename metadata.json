@@ -1,0 +1,10 @@
+{
+  "name": "MILMUR Land Management",
+  "description": "MILMUR Land Management | Veteran & Firefighter-Owned Vegetation Management in Central Florida\n4551 W Cardinal St, Ste 3, Homosassa, FL 34446 · (352) 515-8828 · office@milmur.com\nForestry Mulching • Invasive Species Removal • Brush Control • Storm Recovery",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
